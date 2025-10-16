@@ -1,0 +1,3 @@
+WebMind is based on several free and open source software libraries and
+could not have been developed without them. Here we describle the licensing
+terms under which we are using them.
